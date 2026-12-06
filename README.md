@@ -1,11 +1,14 @@
 # melonDS Emulator
 
-OpenPak's melonDS Emulator.
+OpenPak's melonDS Emulator — a transitional development-track fork based on melonDS (no public
+OpenPak builds advertised; not part of public alpha). It is not an official melonDS release;
+report OpenPak integration issues to [`openpak/melonds`](https://github.com/openpak/melonds/issues),
+not upstream melonDS.
 
 | | |
 | --- | --- |
 | Console | DS |
-| Kind | Emulator |
+| Kind | Emulator (transitional development track) |
 | Based on | [melonDS](https://github.com/melonDS-emu/melonDS) (GPL-3.0-or-later as upstream) |
 | Licence | As upstream, see [LICENSE](LICENSE) |
 
